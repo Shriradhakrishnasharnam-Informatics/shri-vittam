@@ -1,0 +1,21 @@
+{
+  "name": "Shri Vittam — Personal Finance & Family Wealth Legacy",
+  "short_name": "Shri Vittam",
+  "description": "100% offline-first, trilingual Personal Finance, Portfolio & Family Wealth Legacy PWA by Shriradhakrishnasharnam Informatics.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF7F2",
+  "theme_color": "#B84315",
+  "lang": "en",
+  "categories": ["finance", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

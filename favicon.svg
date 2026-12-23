@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Shri Vittam">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8F00"/>
+      <stop offset="52%" stop-color="#D84315"/>
+      <stop offset="100%" stop-color="#880E4F"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="30%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" ry="28" fill="url(#bgGrad)" stroke="#FFD54F" stroke-width="5"/>
+  <rect x="11" y="11" width="106" height="106" rx="22" ry="22" fill="url(#sheen)" stroke="#FFD54F" stroke-opacity="0.38" stroke-width="1.5"/>
+  <text x="64" y="84" text-anchor="middle" font-family="'Noto Serif Devanagari', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Mangal', serif" font-size="66" font-weight="700" fill="#FFF8E1" letter-spacing="0">श्री</text>
+</svg>

@@ -1,0 +1,264 @@
+/*
+ * Shriradhakrishnasharnam Informatics — Shri Software Ecosystem
+ * Copyright (C) 2026 B. R. Shriradhakrishnasharnam / Shriradhakrishnasharnam Informatics
+ *
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
+ */
+
+/* ==========================================================================
+   SHRI VITTAM — Strict A4 Print-Ready Family Legacy Dossier Stylesheet
+   Zero side-clipping, crisp ink-friendly B&W/Grayscale readability.
+   ========================================================================== */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm 11mm 14mm 11mm;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    filter: none !important;
+  }
+
+  html, body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    font-size: 9pt !important;
+    line-height: 1.38 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Hide interactive application shell completely */
+  .topbar,
+  .sidebar,
+  .sidebar-backdrop,
+  .bottom-nav,
+  .main-content,
+  .modal-backdrop,
+  .lock-screen,
+  .toast-container,
+  .no-print {
+    display: none !important;
+  }
+
+  /* Show strictly the A4 Family Legacy Dossier */
+  .print-dossier {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #111111 !important;
+  }
+
+  .pd-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #111111;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+    gap: 12px;
+  }
+
+  .pd-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .pd-brand img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .pd-brand h1 {
+    font-family: 'Noto Serif Devanagari', Georgia, serif;
+    font-size: 16pt;
+    margin: 0;
+    color: #111111;
+  }
+
+  .pd-brand p {
+    font-size: 8.5pt;
+    color: #444444;
+    margin: 2px 0 0;
+  }
+
+  .pd-meta {
+    text-align: right;
+    font-size: 8pt;
+    color: #333333;
+  }
+
+  .pd-warning {
+    border: 1.5px solid #111111;
+    background: #F5F5F5 !important;
+    padding: 6px 10px;
+    font-size: 8pt;
+    margin-bottom: 10px;
+    border-radius: 3px;
+  }
+
+  .pd-note-box {
+    border: 1px solid #666666;
+    background: #FAFAFA !important;
+    padding: 8px 10px;
+    margin-bottom: 12px;
+    font-size: 8.8pt;
+    white-space: pre-wrap;
+    border-radius: 3px;
+  }
+
+  .pd-section {
+    margin-bottom: 12px;
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+
+  .pd-section-break {
+    page-break-before: always;
+    break-before: page;
+  }
+
+  .pd-section h2 {
+    font-family: 'Noto Serif Devanagari', Georgia, serif;
+    font-size: 11pt;
+    margin: 0 0 6px;
+    padding: 3px 6px;
+    background: #ECECEC !important;
+    border-left: 3px solid #111111;
+    border-bottom: 1px solid #CCCCCC;
+    color: #111111;
+  }
+
+  .pd-kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    margin-bottom: 8px;
+  }
+
+  .pd-kpi {
+    border: 1px solid #999999;
+    padding: 6px 8px;
+    text-align: center;
+    border-radius: 2px;
+  }
+
+  .pd-kpi-label {
+    font-size: 7pt;
+    text-transform: uppercase;
+    color: #444444;
+  }
+
+  .pd-kpi-val {
+    font-size: 10.5pt;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    margin-top: 2px;
+  }
+
+  .pd-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.7pt;
+    table-layout: fixed;
+    word-wrap: break-word;
+    margin-bottom: 6px;
+  }
+
+  .pd-table th,
+  .pd-table td {
+    border: 0.6pt solid #888888;
+    padding: 4px 5px;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+  }
+
+  .pd-table th {
+    background: #F0F0F0 !important;
+    font-weight: 700;
+    color: #111111;
+  }
+
+  .pd-table td.num,
+  .pd-table th.num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .pd-table tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .pd-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+    font-size: 8pt;
+  }
+
+  .pd-kv {
+    border: 0.6pt solid #AAAAAA;
+    padding: 4px 6px;
+  }
+
+  .pd-kv strong {
+    display: block;
+    font-size: 6.8pt;
+    text-transform: uppercase;
+    color: #444444;
+  }
+
+  .pd-claim-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+
+  .pd-claim-box {
+    border: 0.6pt solid #777777;
+    padding: 5px 7px;
+    font-size: 7.5pt;
+    break-inside: avoid;
+  }
+
+  .pd-claim-box strong {
+    display: block;
+    margin-bottom: 2px;
+    font-size: 8pt;
+  }
+
+  .pd-footer {
+    margin-top: 14px;
+    padding-top: 6px;
+    border-top: 1px solid #999999;
+    text-align: center;
+    font-size: 7.2pt;
+    color: #444444;
+  }
+
+  .pd-sig-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 22px;
+    font-size: 8pt;
+  }
+
+  .pd-sig-line {
+    border-top: 1px solid #333333;
+    padding-top: 4px;
+    text-align: center;
+  }
+}
