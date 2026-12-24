@@ -1604,7 +1604,7 @@ table.data-table td input.num-input {
 }
 
 /* ==========================================================================
-   RESPONSIVE BREAKPOINTS (Mobile -> 12-inch Tablet -> Desktop)
+   RESPONSIVE BREAKPOINTS (Smartphone -> Tablet -> Laptop / Desktop)
    ========================================================================== */
 
 @media (max-width: 1180px) {
